@@ -123,7 +123,14 @@ export function Footer() {
           <p>© {new Date().getFullYear()} 963 Running Club. {dict.footer.rights}</p>
           <p className="flex items-center gap-2">
             <span className="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-green-500" />
-            Designed by Arisan
+            <a
+              href="https://thisisamirm.ir/services"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline transition-colors hover:text-ink-900 dark:hover:text-white"
+            >
+              Built by Arisan
+            </a>
           </p>
         </div>
       </div>
