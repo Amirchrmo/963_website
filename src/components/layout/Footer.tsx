@@ -6,7 +6,7 @@ import { ThemeLogo } from '@/components/ui/ThemeLogo';
 import { stravaLogo } from '@/lib/images';
 
 export function Footer() {
-  const { dict } = useI18n();
+  const { dict, locale } = useI18n();
 
   const exploreLinks = [
     { href: '/about', label: dict.nav.about },
@@ -129,7 +129,7 @@ export function Footer() {
               rel="noopener noreferrer"
               className="link-underline transition-colors hover:text-ink-900 dark:hover:text-white"
             >
-              Built by Arisan
+              {locale === 'fa' ? 'ساخته شده توسط Arisan' : 'Built by Arisan'}
             </a>
           </p>
         </div>
